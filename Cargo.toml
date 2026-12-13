@@ -1,0 +1,13 @@
+[package]
+name = "ict-x-alchemist"
+version = "1.0.0"
+edition = "2021"
+description = "Static site generator (Rust) for the ICT x Alchemist portfolio website of Rahmat Syah Putra"
+license = "MIT"
+
+# No external dependencies: the generator only uses the Rust standard
+# library, so builds are fast and work anywhere Cargo is available
+# (including Cloudflare Pages' free build environment).
+
+[profile.release]
+opt-level = 3
