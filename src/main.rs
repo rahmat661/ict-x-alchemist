@@ -216,7 +216,7 @@ fn render_figure(fig: &Figure, html: &mut String) {
 fn render_page(css: &str) -> String {
     let mut h = String::with_capacity(32 * 1024);
     h.push_str("<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">\n");
-    h.push_str("<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n");
+    h.push_str("<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<meta name=\"color-scheme\" content=\"dark\">\n<meta name=\"theme-color\" content=\"#0a141f\">\n");
     h.push_str(&format!("<title>{}</title>\n", esc(SITE.title)));
     h.push_str("<style>\n");
     h.push_str(css);
