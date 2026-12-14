@@ -95,11 +95,11 @@ patterns — then grades every POI instead of leaving the trader to eyeball fort
 
 const CHIPS: &[Chip] = &[
     Chip { before: "", highlight: "FRESH", after: " · WATCH status", watch: false },
-    Chip { before: "confluence ", highlight: "x/6", after: "", watch: false },
+    Chip { before: "POI ", highlight: "quality score", after: "", watch: false },
     Chip { before: "OB grade ", highlight: "B 9.5", after: "", watch: true },
     Chip { before: "test count ", highlight: "1×–3×", after: "", watch: false },
-    Chip { before: "fib inside POI ", highlight: "0.62–0.88", after: "", watch: false },
-    Chip { before: "entry / SL / ", highlight: "RR box", after: "", watch: true },
+    Chip { before: "unswept ", highlight: "BSL / SSL", after: "", watch: false },
+    Chip { before: "clear ", highlight: "invalidation", after: "", watch: true },
 ];
 
 const MAPS_FIGURE: Figure = Figure {
