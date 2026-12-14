@@ -168,10 +168,8 @@ const SERVICES_NOTE: &str = "I communicate mainly in writing, so every requireme
 stays documented. You receive progress screenshots, clean commented code, and a short usage guide.";
 
 const CONTACTS: &[Contact] = &[
-    Contact { label: "WhatsApp", href: "https://wa.me/6289512515523", icon: "assets/icons/whatsapp.svg" },
     Contact { label: "Gmail", href: "https://mail.google.com/mail/?view=cm&to=rahmatsyahputra922@gmail.com", icon: "assets/icons/gmail.svg" },
     Contact { label: "GitHub", href: "https://github.com/rahmat661", icon: "assets/icons/github.svg" },
-    Contact { label: "Instagram", href: "https://instagram.com/ictxalc", icon: "assets/icons/instagram.svg" },
 ];
 
 // ---------------------------------------------------------------------------
